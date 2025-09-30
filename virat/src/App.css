@@ -1,0 +1,104 @@
+/* App.css */
+
+/* Import a unique Google Font (e.g., 'Poppins') */
+
+
+body {
+  margin: 0;
+ 
+  background-image: url('C:\Users\maboo\Desktop\istockphoto-1271863211-612x612.jpg');
+  background-size:cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: #333;
+}
+
+.app-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Counter container styling */
+.counter-box {
+  background-color: rgba(255, 255, 255, 0.85);
+  border: 2px solid #8a2be2;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.3);
+  width: 260px;
+  height: 300px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between; /* Keeps buttons at the bottom */
+  align-items: center;
+}
+
+/* Header (Count display) */
+.counter-header {
+  font-size: 24px;
+  font-weight: 600;
+  color: #8a2be2;
+  background-color: #e0f7fa;
+  padding: 10px 20px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 8px black;
+  width: 100%;
+  text-align: center;
+}
+
+/* Buttons */
+.ibut,
+.rbut {
+  height: 40px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+.ibut {
+  background-color: #ff9800;
+  color: white;
+  margin-top: 10px;
+}
+
+.rbut {
+  background-color: #212121;
+  color: white;
+  margin-top: 10px;
+}
+
+.ibut:hover,
+.rbut:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
+/* App.css */
+
+/* Add to existing styles */
+
+.dbut {
+  background-color: #03a9f4; /* Bright blue */
+  color: white;
+  margin-top: 10px;
+  height: 40px;
+  width: 100%;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2);
+  transition: all 0.2s ease-in-out;
+}
+
+.dbut:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
+}
